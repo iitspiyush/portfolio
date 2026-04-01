@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/* Enable class-based dark mode for Tailwind v4 */
+@variant dark (&:where(.dark, .dark *));
+
+/* Global Base Layer Setup */
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Premium Text Highlight Selection */
+::selection {
+  background-color: rgba(34, 211, 238, 0.3); /* Elegant cyan overlay */
+  color: #ffffff;
+}
+
+/* Custom Luxury Scrollbar (Webkit) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030712;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 5px;
+  border: 2px solid #030712; /* Inset effect */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+  cursor: pointer;
+}
+
+/* Clean UI Focus Rings (Keyboard Navigation Accessibility) */
+*:focus-visible {
+  outline: 2px solid rgba(34, 211, 238, 0.6);
+  outline-offset: 4px;
+}
+
+/* Custom Utility Classes */
+.text-balance {
+  text-wrap: balance;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+/* Original Inherited Animations (Smoothed) */
+@keyframes moveGlow1 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-20%, -15%); }
+}
+
+@keyframes moveGlow2 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(20%, 15%); }
+}
